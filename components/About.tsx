@@ -8,7 +8,7 @@ export default function About() {
                 <div className="mt-5 flex flex-col items-start gap-5 sm:flex-row sm:gap-6 md:gap-8">
                     <div className="shrink-0">
                         <Image
-                            src="/images/ziel-1.jpg"
+                            src="/images/ziell.jpg"
                             alt="Profile photo"
                             width={280}
                             height={280}
