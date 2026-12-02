@@ -8,7 +8,7 @@ export default function About() {
                 <div className="mt-5 flex flex-col items-start gap-5 sm:flex-row sm:gap-6 md:gap-8">
                     <div className="shrink-0">
                         <Image
-                            src="/images/ziel.jpg"
+                            src="/images/ziel-3.jpg"
                             alt="Profile photo"
                             width={280}
                             height={280}
@@ -26,7 +26,7 @@ export default function About() {
                         </p>
                         <p>
                             I&apos;m currently studying at <strong>Electronic Engineering Polytechnic Institute of Surabaya </strong>
-                            in the <strong>Applied Bachelor of Informatics Engineering program (2024-present)</strong>.
+                            in the <strong>Bachelor of Applied Science in Informatics Engineering (2024-present)</strong>.
                         </p>
                         <p>
                             Outside of design and development, I also enjoy <strong>photography</strong>.
@@ -37,10 +37,10 @@ export default function About() {
                         <div className="pt-2 text-left">
                             <div className="flex flex-wrap gap-2">
                                 <span className="rounded-full bg-sky-100 px-3 py-1.5 text-xs font-semibold text-sky-700 ring-1 ring-sky-200">
-                                    UI/UX Design
+                                    UI/UX Designer
                                 </span>
                                 <span className="rounded-full bg-indigo-100 px-3 py-1.5 text-xs font-semibold text-indigo-700 ring-1 ring-indigo-200">
-                                    Frontend Development
+                                    Frontend Developer
                                 </span>
                                 <span className="rounded-full bg-pink-100 px-3 py-1.5 text-xs font-semibold text-pink-700 ring-1 ring-pink-200">
                                     Photography
